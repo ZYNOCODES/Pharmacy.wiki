@@ -1,4 +1,4 @@
-Welcome to the Pharmacy wiki!
+Welcome to the Pharmacy 
 ## Login Page 
 ![login](https://user-images.githubusercontent.com/119061162/212734523-ec5f49c6-c88a-494c-871d-42421b045220.png)
 ## Caisse interface
